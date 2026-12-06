@@ -1,0 +1,6 @@
+company-profile-zidni-syukuri.html
+.env
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db

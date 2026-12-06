@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Zidni Syukuri — HR Consultant &amp; People System Architect</title>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<!-- Top Announcement Bar (30% Charcoal Black) -->
+<div class="promo-banner">
+    Tersedia untuk proyek sistem manajemen SDM secara remote — <span>Skala UMKM hingga Middle Enterprise</span>
+</div>
+<!-- Stationary Sticky Top Navigation Bar (60% Soft Off-White) -->
+<header>
+<div class="container nav-inner">
+<a class="brand" href="#">
+<span class="brand-mark"></span>
+<span>Zidni Syukuri</span>
+</a>
+<ul class="nav-links">
+<li><a href="#layanan">Layanan HR</a></li>
+<li><a href="#portofolio">Pengalaman Klien</a></li>
+<li><a href="#profil">Tentang Saya</a></li>
+</ul>
+<div class="nav-actions">
+<a class="btn btn-ghost" href="https://www.linkedin.com/in/zidni-syukuri/" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+<a class="btn btn-primary" href="https://wa.me/6287738248510" target="_blank" rel="noopener noreferrer">Konsultasi</a>
+</div>
+</div>
+</header>
+<main>
+<!-- =====================================================================
+         BAGIAN PALING ATAS (HERO SECTION) DENGAN VIDEO & KALIMAT UTAMA:
+         - Menampilkan video MP4 Anda secara penuh di bagian yang memuat kalimat:
+           "Semua sistem manajemen SDM bisnis Anda, terstruktur dalam satu alur.
+           Perkenalkan, saya Zidni Syukuri..."
+         - Video "video cutter.mp4" otomatis diputar sebagai background hero.
+         - Autoplay, muted, loop, dan playsinline untuk pengalaman tanpa klik.
+         ===================================================================== -->
+<section class="hero-fullbleed">
+<!-- Native Video Background -->
+<video autoplay="" class="hero-native-video" id="heroVideo" loop="" muted="" onloadeddata="this.classList.add('loaded')" playsinline="">
+<source src="assets/video/hero-bg.mp4" type="video/mp4"/>
+</video>
+<!-- Warm Sunlit Modern Office Animation Backdrop (Visible while video loads or if MP4 not yet attached) -->
+<div class="hero-office-backdrop"></div>
+<!-- Architectural Window, Arch & Minimalist Laptop Desk Scene -->
+<svg class="office-architecture-svg" preserveaspectratio="xMidYMid slice" viewbox="0 0 1440 700">
+<rect fill="rgba(255,250,242,0.34)" height="490" rx="6" stroke="rgba(255,255,255,0.5)" stroke-width="2" width="380" x="30" y="30"></rect>
+<line stroke="rgba(255,255,255,0.45)" stroke-width="2" x1="220" x2="220" y1="30" y2="520"></line>
+<line stroke="rgba(255,255,255,0.45)" stroke-width="2" x1="30" x2="410" y1="275" y2="275"></line>
+<path d="M 740 700 L 740 210 A 230 230 0 0 1 1200 210 L 1200 700 Z" fill="rgba(255,248,238,0.24)" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"></path>
+<polygon fill="rgba(56,48,40,0.44)" points="0,565 1440,525 1440,700 0,700"></polygon>
+<g transform="translate(830, 395)">
+<rect fill="#232427" height="135" rx="8" stroke="rgba(255,255,255,0.28)" stroke-width="2" width="210" x="20" y="0"></rect>
+<rect fill="#32353b" height="118" rx="4" width="194" x="28" y="8"></rect>
+<polygon fill="#3a3c42" points="0,135 250,135 275,152 -25,152"></polygon>
+</g>
+</svg>
+<!-- Contrast Gradient for Crisp White Typography -->
+<div class="hero-readability-gradient"></div>
+<!-- Glowing Electric Blue Data Flow Swirl -->
+<svg class="blue-flow-ribbon" id="blueRibbonOverlay" preserveaspectratio="none" viewbox="0 0 1440 700">
+<path class="ribbon-path-main" d="M 140 240 C 360 80, 620 420, 880 260 C 1080 140, 1240 290, 1380 210"></path>
+<path class="ribbon-path-sub" d="M 180 290 C 410 150, 640 460, 910 295 C 1100 180, 1250 320, 1390 245"></path>
+</svg>
+<div class="hero-stage-bounds">
+<!-- Floating Chart Card #1 (Left Top) -->
+<div class="holo-chart-card holo-card-left">
+<div class="holo-label">
+<span>KPI &amp; Performa Tim</span>
+<span style="color: var(--color-electric-blue);">Live</span>
+</div>
+<div class="holo-value">94.8% <span>+18%</span></div>
+<svg class="sparkline-svg" viewbox="0 0 200 36">
+<defs>
+<lineargradient id="blueArea1" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#2858FF" stop-opacity="0.28"></stop>
+<stop offset="100%" stop-color="#2858FF" stop-opacity="0"></stop>
+</lineargradient>
+</defs>
+<path d="M0,30 Q35,24 65,26 T130,12 T200,5 L200,36 L0,36 Z" fill="url(#blueArea1)"></path>
+<path d="M0,30 Q35,24 65,26 T130,12 T200,5" fill="none" stroke="#2858FF" stroke-width="2"></path>
+</svg>
+</div>
+<!-- Floating Chart Card #2 (Center-Top) -->
+<div class="holo-chart-card holo-card-center">
+<div class="holo-label">
+<span>Employee Profiling</span>
+<span>Company Value</span>
+</div>
+<div class="holo-value">6+ Kota <span>UMKM–Middle</span></div>
+<svg class="sparkline-svg" viewbox="0 0 200 36">
+<path d="M0,26 L40,22 L80,28 L120,14 L160,16 L200,6" fill="none" stroke="#2858FF" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+<!-- Floating Chart Card #3 (Right) -->
+<div class="holo-chart-card holo-card-right">
+<div class="holo-label">
+<span>Job Grading &amp; Bonus</span>
+<span style="color: var(--color-electric-blue);">UGM</span>
+</div>
+<div class="holo-value">Terstruktur <span>100%</span></div>
+<svg class="sparkline-svg" viewbox="0 0 180 36">
+<rect fill="rgba(40,88,255,0.25)" height="16" rx="3" width="16" x="8" y="20"></rect>
+<rect fill="rgba(40,88,255,0.45)" height="22" rx="3" width="16" x="36" y="14"></rect>
+<rect fill="rgba(40,88,255,0.35)" height="18" rx="3" width="16" x="64" y="18"></rect>
+<rect fill="rgba(40,88,255,0.75)" height="28" rx="3" width="16" x="92" y="8"></rect>
+<rect fill="#2858FF" height="32" rx="3" width="16" x="120" y="4"></rect>
+</svg>
+</div>
+<!-- Crisp White Headline & Electric Blue CTA at Bottom-Left -->
+<div class="hero-bottomleft-copy">
+<div class="hero-eyebrow-pill">
+<span class="hero-eyebrow-dot"></span>
+<span>HR Consultant</span>
+</div>
+<h1 class="font-editorial">
+            Semua sistem manajemen SDM bisnis Anda, terstruktur dalam satu alur.
+          </h1>
+<p>
+            Perkenalkan, saya <strong>Zidni Syukuri</strong>. Saya membantu <em>business owner</em> membangun sistem manajemen SDM dan mendapatkan talenta secara cepat serta tepat—dirancang praktis untuk bisnis skala UMKM hingga <em>middle</em>.
+          </p>
+<div class="hero-cta-group">
+<a class="btn btn-primary" href="https://www.linkedin.com/in/zidni-syukuri/" rel="noopener noreferrer" target="_blank">
+              Terhubung di LinkedIn
+            </a>
+<a class="btn btn-outline-light" href="#layanan">
+              Eksplorasi Sistem HR
+            </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Monochrome client logo marquee: directly below hero, above credentials -->
+<section aria-label="Logo klien dan mitra" class="client-marquee">
+<div class="client-marquee-track">
+<div class="client-logo-group">
+<div class="client-logo"><img alt="Cloudcakes" loading="eager" src="assets/logos/cloudcakes.png"/></div>
+<div class="client-logo"><img alt="KirimInAja" loading="eager" src="assets/logos/kiriminaja.svg"/></div>
+<div class="client-logo"><img alt="Kiaudental" loading="eager" src="assets/logos/kiaudental.jpg"/></div>
+<div class="client-logo"><img alt="Golden Smile Dental Clinic" loading="eager" src="assets/logos/golden-smile.jpg"/></div>
+<div class="client-logo"><img alt="Luminara Aesthetic Dental Clinic" loading="eager" src="assets/logos/luminara.png"/></div>
+<div class="client-logo"><img alt="Kalaborasi" loading="eager" src="assets/logos/kalaborasi.png"/></div>
+<div class="client-logo"><img alt="BEEME Mom &amp; Baby Skincare" loading="eager" src="assets/logos/beeme.png"/></div>
+</div>
+<div aria-hidden="true" class="client-logo-group">
+<div class="client-logo"><img alt="Cloudcakes" loading="eager" src="assets/logos/cloudcakes.png"/></div>
+<div class="client-logo"><img alt="KirimInAja" loading="eager" src="assets/logos/kiriminaja.svg"/></div>
+<div class="client-logo"><img alt="Kiaudental" loading="eager" src="assets/logos/kiaudental.jpg"/></div>
+<div class="client-logo"><img alt="Golden Smile Dental Clinic" loading="eager" src="assets/logos/golden-smile.jpg"/></div>
+<div class="client-logo"><img alt="Luminara Aesthetic Dental Clinic" loading="eager" src="assets/logos/luminara.png"/></div>
+<div class="client-logo"><img alt="Kalaborasi" loading="eager" src="assets/logos/kalaborasi.png"/></div>
+<div class="client-logo"><img alt="BEEME Mom &amp; Baby Skincare" loading="eager" src="assets/logos/beeme.png"/></div>
+</div>
+</div>
+</section>
+<!-- Dynamic proof strip -->
+<section aria-label="Dampak dan pengalaman" class="proof-strip"><div class="container proof-layout"><div class="proof-copy"><div class="proof-intro"><span class="proof-kicker">Dampak &amp; pengalaman</span><p>Fondasi SDM yang tumbuh bersama bisnis.</p></div><div class="proof-item"><span class="proof-index">01 / INDUSTRI</span><strong>IT &amp; Services<br/>Industry</strong><i aria-hidden="true" class="proof-accent proof-accent-one"></i></div><div class="proof-item"><span class="proof-index">02 / SPESIALISASI</span><strong>HR System &amp;<br/>Talent Acquisition</strong><i aria-hidden="true" class="proof-accent proof-accent-two"></i></div><div class="proof-item"><span class="proof-index">03 / SKALA</span><strong>UMKM hingga<br/>Middle Business</strong><i aria-hidden="true" class="proof-accent proof-accent-three"></i></div></div><div class="proof-photo"><img alt="Zidni Syukuri — HR Consultant" loading="lazy" src="assets/images/zidni-syukuri-portrait.png"/><div class="proof-photo-label">PEOPLE · PROCESS · TECHNOLOGY</div></div></div></section>
+<!-- Services Section -->
+<section id="layanan">
+<div class="container">
+<div class="section-header">
+<span class="eyebrow">Lingkup Layanan SDM</span>
+<h2 class="font-editorial heading-md" style="font-weight: 800; color: #000000;">SISTEM YANG RAPI AGAR TIM BEKERJA DENGAN ARAH YANG JELAS</h2>
+<p>
+            Setiap modul dirancang khusus menyesuaikan tahap pertumbuhan bisnis Anda, sehingga mudah dijalankan oleh operasional harian maupun manajemen.
+          </p>
+</div>
+<div class="services-grid">
+<div class="paper-card" tabindex="0" role="button" aria-pressed="false" aria-label="Tampilkan detail layanan">
+<div>
+<div class="card-index">01 — PERFORMANCE</div>
+<h3>Penyusunan KPI</h3>
+<p>Merumuskan indikator kinerja utama yang objektif dan terukur untuk setiap posisi agar target bisnis terhubung langsung dengan eksekusi harian tim.</p>
+</div>
+</div>
+<div class="paper-card" tabindex="0" role="button" aria-pressed="false" aria-label="Tampilkan detail layanan">
+<div>
+<div class="card-index">02 — CULTURE &amp; FIT</div>
+<h3>Employee Profiling</h3>
+<p>Pemetaan karakter dan kompetensi karyawan berbasis <em>company value</em> untuk memastikan keselarasan budaya kerja serta pengembangan potensi individu.</p>
+</div>
+</div>
+<div class="paper-card" tabindex="0" role="button" aria-pressed="false" aria-label="Tampilkan detail layanan">
+<div>
+<div class="card-index">03 — REWARD SYSTEM</div>
+<h3>Sistem Bonus Berbasis Performa</h3>
+<p>Skema insentif dan bonus yang adil serta transparan berdasarkan pencapaian KPI, mendorong produktivitas tim tanpa membebani arus kas perusahaan.</p>
+</div>
+</div>
+<div class="paper-card" tabindex="0" role="button" aria-pressed="false" aria-label="Tampilkan detail layanan">
+<div>
+<div class="card-index">04 — STRUCTURE</div>
+<h3>Job Grading &amp; Struktur</h3>
+<p>Penataan jenjang jabatan, bobot tanggung jawab, dan jalur karier yang jelas agar struktur organisasi siap menghadapi ekspansi cabang maupun tim.</p>
+</div>
+</div>
+<div class="paper-card" tabindex="0" role="button" aria-pressed="false" aria-label="Tampilkan detail layanan">
+<div>
+<div class="card-index">05 — HIRING</div>
+<h3>Rekrutmen Cepat &amp; Tepat</h3>
+<p>Proses seleksi menyeluruh mulai dari penyaringan kandidat hingga asesmen psikologis untuk mendapatkan SDM yang kompeten dalam waktu singkat.</p>
+</div>
+</div>
+<div class="paper-card" tabindex="0" role="button" aria-pressed="false" aria-label="Tampilkan detail layanan">
+<div>
+<div class="card-index">06 — CUSTOM HR</div>
+<h3>Sistem Manajemen SDM Terpadu</h3>
+<p>Penyusunan SOP HR, <em>employee engagement</em>, dan tata kelola SDM menyeluruh yang fleksibel diterapkan pada bisnis UMKM maupun skala menengah.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Client Track Record Section -->
+<section id="portofolio">
+<div class="container track-record-grid">
+<div>
+<span class="eyebrow">Klien &amp; Dampak Nyata</span>
+<h2 class="font-editorial heading-md">Mendampingi berbagai sektor bisnis lintas kota secara remote</h2>
+<p class="text-muted" style="margin: 24px 0 32px; font-size: 18px; line-height: 1.56;">
+            Pengalaman di industri <em>Information Technology &amp; Services</em> dipadukan dengan pendampingan langsung bagi pemilik bisnis di sektor kesehatan, F&amp;B, dan perusahaan rintisan teknologi.
+          </p>
+<a class="btn btn-primary" href="https://wa.me/6287738248510" rel="noopener noreferrer" target="_blank">
+            Diskusikan Kebutuhan Bisnis Anda
+          </a>
+</div>
+<div class="client-list">
+<div class="client-row">
+<div class="client-meta">
+<span class="pill-tag">Healthcare &amp; Clinics</span>
+<span class="text-muted" style="font-size: 13px;">4 Kota</span>
+</div>
+<h4>Jaringan Klinik Gigi</h4>
+<p>Membangun sistem manajemen SDM terstandar untuk klinik gigi yang beroperasi di Tanjung Pinang, Cilegon, Yogyakarta, dan Tangerang.</p>
+</div>
+<div class="client-row">
+<div class="client-meta">
+<span class="pill-tag">F&amp;B Multi-Outlet</span>
+<span class="text-muted" style="font-size: 13px;">4 Cabang</span>
+</div>
+<h4>Cafe International Fusion</h4>
+<p>Merancang tata kelola SDM, KPI operasional, dan sistem tim untuk 3 cabang di Denpasar serta 1 cabang di Jakarta.</p>
+</div>
+<div class="client-row">
+<div class="client-meta">
+<span class="pill-tag">Technology</span>
+<span class="text-muted" style="font-size: 13px;">Yogyakarta</span>
+</div>
+<h4>Tech Startup di Jogja</h4>
+<p>Menangani kebutuhan <em>talent acquisition</em> dan rekrutmen strategis untuk mendapatkan SDM teknologi dan operasional secara cepat dan tepat.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- =====================================================================
+         PROFIL PROFESIONAL ZIDNI SYUKURI:
+         Tata letak 3 kolom menempatkan Foto Zidni Syukuri pada posisi No. 2 dari Kanan
+         (Kolom 1: Bio & CTA | Kolom 2 [No. 2 dari kanan]: Foto Zidni | Kolom 3: Kredensial)
+         ===================================================================== -->
+<section id="profil">
+<div class="container">
+<div class="about-box">
+<!-- Kolom 1 (Kiri): Bio & Tombol -->
+<div>
+<span class="eyebrow">Profil Profesional</span>
+<h2 class="font-editorial heading-sm" style="margin-bottom: 16px;">Zidni Syukuri</h2>
+<p style="font-size: 16px; line-height: 1.65; margin-bottom: 24px;">
+              Profesional HR berbasis di Yogyakarta dengan latar belakang pendidikan Psikologi dari <strong style="color: #ffffff;">Universitas Gadjah Mada (UGM)</strong>. Memiliki rekam jejak teruji di industri <em>Information Technology &amp; Services</em>, serta berfokus pada pengembangan sumber daya manusia, akuisisi talenta, dan <em>employee engagement</em>.
+            </p>
+<div id="kontak" style="display: flex; gap: 16px; flex-wrap: wrap;">
+<a class="btn btn-primary" href="https://www.linkedin.com/in/zidni-syukuri/" rel="noopener noreferrer" target="_blank">
+                Kunjungi Profil LinkedIn
+              </a>
+<a class="btn btn-primary" href="https://wa.me/6287738248510" rel="noopener noreferrer" target="_blank">
+                Hubungi Saya
+              </a>
+</div>
+</div>
+<!-- Kolom 2 (Posisi No. 2 dari Kanan): Foto Zidni Syukuri -->
+
+<!-- Kolom 3 (Paling Kanan): Daftar Kredensial -->
+<ul class="credential-list">
+<li>
+<strong>Pendidikan</strong>
+<span>Psikologi — Universitas Gadjah Mada (UGM)</span>
+</li>
+<li>
+<strong>Keahlian Inti</strong>
+<span>Human Resources, Talent Acquisition, Employee Engagement</span>
+</li>
+<li>
+<strong>Latar Belakang Industri</strong>
+<span>Information Technology &amp; Services, F&amp;B, Healthcare, Startup</span>
+</li>
+<li>
+<strong>Lokasi Basis</strong>
+<span>Yogyakarta, Indonesia (Melayani klien seluruh Indonesia)</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer>
+<div class="container footer-inner">
+<div class="brand">
+<span class="brand-mark"></span>
+<span>Zidni Syukuri — HR Consultant</span>
+</div>
+<div style="font-size: 14px; color: var(--color-charcoal-soft);">
+        © 2026 Zidni Syukuri. Tersedia untuk kolaborasi sistem HR UMKM &amp; Middle Enterprise.
+      </div>
+</div>
+</footer>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
